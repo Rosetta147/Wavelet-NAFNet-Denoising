@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+outputs/
+*.pth
+*.pt
+*.ckpt
+
+*.dcm
+*.dicom
+
+.ipynb_checkpoints/
+.DS_Store
